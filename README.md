@@ -8,7 +8,7 @@
 1. **Bản Web OS (GitHub Pages):** Chạy trực tiếp trên trình duyệt với giao diện kiểu Windows 11.
 2. **Bản cài đặt chính thức (ISO v1.0):** Dành cho **học sinh, giáo viên và người dùng phổ thông**, xây dựng trên cốt lõi **Windows 10 LTSC 2021**, **mod giao diện macOS** và **hình nền True and the Rainbow Kingdom**.
 
-> **Tải bộ cài ISO & kiểm tra SHA-256:** Chỉ cần bấm vào **[tab tag v1.0](https://github.com/OrenbyLong/longtrueOS/releases/tag/v1.0)** (không dùng `v1.0.0`) để nhận file `LongTrueOS-v1.0.iso` và đối chiếu mã **SHA-256** trong `SHA256SUMS.txt`.
+> **Tải bộ cài ISO & kiểm tra SHA-256:** Chỉ cần bấm vào **[tab tag v1.0](https://github.com/OrenbyLong/longtrueOS/releases/tag/v1.0)** để đối chiếu mã **SHA-256** trong `SHA256SUMS.txt` và link nhận file `LongTrueOS v1.0.iso` ở mediafire (https://www.mediafire.com/file/k0ftk9zq983pm8i/LongTrueOS+V1.0.iso/file) .
 
 ## Mục lục
 
@@ -34,18 +34,16 @@
 
 ## Bản cài đặt ISO LongTrueOS v1.0
 
-- **Đối tượng hướng tới:** Học sinh, giáo viên và người dùng phổ thông cần môi trường gọn nhẹ, dễ dùng.
+- **Đối tượng hướng tới:** Học sinh, giáo viên và người dùng phổ thông cần môi trường gọn nhẹ, dễ dùng và sài nhanh hơn giao diện windows.
 - **Nền tảng hệ thống:** Cốt lõi **Windows 10 LTSC 2021** ổn định, ít bloatware.
-- **Giao diện & Thẩm mỹ:** Mod giao diện **macOS** kết hợp **hình nền True and the Rainbow Kingdom**.
-- **Cách nhận file:** Mở trực tiếp **[tab tag v1.0](https://github.com/OrenbyLong/longtrueOS/releases/tag/v1.0)** trên GitHub Releases để tải file ISO và tệp checksum.
+- **Giao diện & Thẩm mỹ:** Mod giao diện **macOS** kết hợp **hình nền True and the Rainbow Kingdom** vì đó là hệ điều hành LongTrueOS (Long là tên mình, True là nhân vật chính trong true and the rainbow kingdom, OS là hệ điều hành).
 
 ## Kiểm tra SHA-256 trước khi cài
 
-1. Vào **[tab tag v1.0](https://github.com/OrenbyLong/longtrueOS/releases/tag/v1.0)** và tải `SHA256SUMS.txt` cùng file `.iso`.
+1. Vào **[tab tag v1.0](https://github.com/OrenbyLong/longtrueOS/releases/tag/v1.0)** và tải `SHA256SUMS.txt`.
 2. Tạo/kiểm tra mã hash theo hướng dẫn trong `SHA256_GUIDE.md` (PowerShell, CMD, macOS Terminal hoặc Linux).
 3. Đảm bảo chuỗi SHA-256 khớp tuyệt đối trước khi ghi USB/máy ảo để cài đặt.
 
 ## Lưu ý quan trọng
 
 - **Thời gian khởi động:** Do sử dụng **mod giao diện macOS**, quá trình khởi động lần đầu hoặc lúc vào desktop có thể **lâu hơn bình thường** — hãy kiên nhẫn chờ hệ thống tải xong các thành phần giao diện.
-- **Tag phát hành:** Luôn dùng **[tab tag v1.0](https://github.com/OrenbyLong/longtrueOS/releases/tag/v1.0)**, không tìm hoặc dùng `v1.0.0`.
