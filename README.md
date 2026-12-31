@@ -5,7 +5,7 @@
 
 Web OS chạy trực tiếp trên trình duyệt với giao diện kiểu Windows 11, song hành cùng **bản cài đặt ISO chính thức (LongTrueOS V1.0)** dành cho **học sinh, giáo viên và người dùng phổ thông** — cốt lõi **Windows 10 LTSC 2021**, **mod giao diện macOS** và **hình nền True and the Rainbow Kingdom**.
 
-> **Nhận file ISO bộ cài đặt:** Vui lòng bấm trực tiếp vào link **[GitHub Releases — Tải LongTrueOS V1.0 ISO](https://github.com/OrenbyLong/longtrueOS/releases)** (hoặc xem **[trang phát hành v1.0.0](https://github.com/OrenbyLong/longtrueOS/releases/tag/v1.0.0)** khi đã xuất bản) để tải file `.iso` và `SHA256SUMS.txt`.
+> **Nhận file ISO bộ cài đặt:** Vui lòng bấm trực tiếp vào link **[GitHub Releases — Tải LongTrueOS V1.0 ISO](https://github.com/OrenbyLong/longtrueOS/releases)** (hoặc xem **[trang phát hành v1.0.0](https://github.com/OrenbyLong/longtrueOS/releases/tag/v1.0)** khi đã xuất bản) để tải file `.iso` và `SHA256SUMS.txt`.
 
 ## Giao diện
 
