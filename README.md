@@ -5,7 +5,7 @@
 [![Core](https://img.shields.io/badge/core-Windows%2010%20LTSC%202021-0078D6?style=flat-square)](https://github.com/OrenbyLong/longtrueOS/releases/tag/v1.0)
 
 **LongTrueOS** gồm hai trải nghiệm song song:
-1. **Bản Web OS (GitHub Pages):** Chạy trực tiếp trên trình duyệt với giao diện kiểu Windows 11.
+1. **Bản Web OS (GitHub Pages):** Chạy trực tiếp trên trình duyệt với giao diện kiểu Windows 10.
 2. **Bản cài đặt chính thức (ISO v1.0):** Dành cho **học sinh, giáo viên và người dùng phổ thông**, xây dựng trên cốt lõi **Windows 10 LTSC 2021**, **mod giao diện macOS** và **hình nền True and the Rainbow Kingdom**.
 
 > **Tải bộ cài ISO & kiểm tra SHA-256:** Bấm **[tải LongTrueOS V1.0.iso (MediaFire)](https://www.mediafire.com/file/k0ftk9zq983pm8i/LongTrueOS+V1.0.iso/file)** để nhận file cài đặt, và mở **[tab tag v1.0](https://github.com/OrenbyLong/longtrueOS/releases/tag/v1.0)** (không dùng `v1.0.0`) để đối chiếu mã **SHA-256** trong `SHA256SUMS.txt`.
