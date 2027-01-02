@@ -20,17 +20,37 @@
 
 ## Giao diện & Trải nghiệm Web OS
 
-- **Chuỗi khởi động đa lớp:** Màn hình tắt nguồn có nút nguồn, BIOS mô phỏng có thanh tiến trình, màn hình boot với logo và vòng xoay, sau đó tới màn hình đăng nhập kèm đồng hồ.
-- **Desktop & Taskbar:** Biểu tượng desktop có chọn/bỏ chọn, menu chuột phải (context menu), taskbar hỗ trợ căn giữa hoặc căn trái, Start Menu ghim ứng dụng và Control Center (gạt nhanh cài đặt, độ sáng, chế độ tối).
-- **Cửa sổ đa nhiệm:** Kéo thả thanh tiêu đề, phóng to/thu nhỏ, ẩn xuống taskbar, đóng cửa sổ và chuyển đổi ứng dụng đang chạy.
+👉 **Dùng thử ngay:** <https://orenbylong.github.io/longtrueOS/>
+
+- **Khởi động nhanh:** Logo hiện khoảng 1 giây rồi vào thẳng màn hình chính, không còn BIOS và màn hình đăng nhập.
+- **Tài khoản người dùng:** Lần đầu sử dụng sẽ tạo tên người dùng, đổi tên trong Cài đặt. Tên được lưu trên trình duyệt, không có mật khẩu.
+- **Hai giao diện:** Giao diện thường và **Liquid Glass** (kính mờ, bo tròn, lấy cảm hứng từ iOS 26).
+- **Desktop & Taskbar:** Biểu tượng desktop, menu chuột phải, Start Menu, Control Center và nút **toàn màn hình** trên thanh tác vụ.
+- **Cửa sổ đa nhiệm:** Kéo thả, phóng to, thu nhỏ, đóng và chuyển đổi giữa các ứng dụng.
+
+### 📱 Chế độ điện thoại
+
+- Tự bật trên điện thoại hoặc màn hình nhỏ, cũng có thể chuyển tay trong **Cài đặt**.
+- Có **thanh thông báo** và **thanh điều hướng** (◀ Quay lại, ● Màn hình chính, ■ Đa nhiệm).
+- Cửa sổ chiếm gần trọn màn hình, không có nút ✕ và —.
+- Nút toàn màn hình nằm trong Cài đặt (một số trình duyệt, nhất là trên iPhone, có thể không hỗ trợ).
 
 ## Tính năng Web OS
 
-- **Notepad:** Soạn thảo văn bản nhanh, thanh công cụ cơ bản.
-- **Calculator:** Máy tính bỏ túi với các phép toán cơ bản và hiển thị kết quả rõ ràng.
-- **Settings:** Đổi hình nền (wallpaper), chuyển giao diện sáng/tối và tùy chỉnh trải nghiệm.
-- **Lucky Wheel:** Vòng quay may mắn có thể chỉnh danh sách mục trực tiếp và quay ngẫu nhiên.
-- **Chess:** Bàn cờ vua 8x8 có gợi ý nước đi hợp lệ và chọn quân trực quan.
+Mỗi ứng dụng có nút **?** để xem hướng dẫn sử dụng.
+
+| Ứng dụng | Mô tả |
+| --- | --- |
+| 🏟️ **Đấu trường Sử Địa** | 104 câu hỏi Lịch sử và Địa lí lớp 6–9, chơi một mình hoặc 2 đội, chọn thời gian, có nhạc nền, âm thanh và hiệu ứng. |
+| ▶️ **LongTube** | Dán link YouTube để xem ngay trong cửa sổ, lưu danh sách đã xem. Gõ tên video sẽ mở kết quả tìm kiếm trên YouTube. |
+| 🎧 **Nhạc** | Nghe nhạc có sẵn hoặc thêm nhạc từ máy, có trộn bài và lặp lại. |
+| 📝 **Notepad** | Soạn thảo văn bản nhanh. |
+| 🧮 **Máy tính** | Các phép tính cơ bản. |
+| ♟️ **Cờ vua** | Chơi với bot 3 mức độ, đổi màu bàn cờ, đi lại nước cờ. |
+| 🎡 **Vòng quay** | Vòng quay may mắn, đua vịt và quét chọn người bằng camera. |
+| ⚙️ **Cài đặt** | Hình nền, thanh tác vụ, âm thanh, tên người dùng, giao diện và chế độ hiển thị. |
+
+> **Lưu ý về LongTube:** Video phát qua trình nhúng `youtube-nocookie.com`, **không chặn quảng cáo**. Một số video không cho phép nhúng. Ứng dụng cần chạy trên GitHub Pages hoặc máy chủ cục bộ, không phát khi mở file trực tiếp.
 
 ## Bản cài đặt ISO LongTrueOS v1.0
 
