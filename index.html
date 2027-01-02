@@ -482,7 +482,7 @@ body.tbleft #tbcenter,body.tbleft #start{left:0}
 .tube .card{display:block;padding:0;background:none;text-align:left;border-radius:14px!important}
 .tube .card img{width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:14px!important;display:block}
 .tube .card span{display:block;padding:8px 4px}
-#tvplay{position:fixed;inset:0;z-index:9500;background:#000;color:#fff;display:flex;flex-direction:column}
+#tvplay{position:absolute;inset:0;z-index:50;background:#000;color:#fff;display:flex;flex-direction:column}
 #tvplay>button{align-self:flex-start;display:flex;align-items:center;gap:6px;margin:6px;padding:7px 16px;border:0;border-radius:99px;background:#fff2;color:#fff;font:inherit;cursor:pointer}
 #tvplay iframe{flex:1;width:100%;border:0}
 #tvplay p{margin:auto;text-align:center;padding:20px}#tvplay a{color:#7ab8ff}
@@ -1287,10 +1287,8 @@ function mountTube(win){
     d.innerHTML=`<button>${I('<path d="M15 5l-7 7 7 7"/>')} Back</button>`;
     if(location.protocol==="file:")d.insertAdjacentHTML("beforeend",`<p>YouTube thường không cho phát khi mở file trực tiếp.<br>Hãy đưa trang lên GitHub Pages.<br><br><a target="_blank" href="https://www.youtube.com/watch?v=${v.id}">Mở trên youtube.com</a></p>`);
     else d.insertAdjacentHTML("beforeend",`<iframe src="https://www.youtube-nocookie.com/embed/${v.id}?autoplay=1&playsinline=1&rel=0" allow="autoplay; encrypted-media; fullscreen; picture-in-picture" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>`);
-    document.body.appendChild(d);
+    root.parentNode.style.position="relative"; root.parentNode.appendChild(d);
     d.querySelector("button").onclick=()=>{d.remove();if(!$(".grid").dataset.search)show(hist())};
-    const fs=d.requestFullscreen||d.webkitRequestFullscreen;
-    if(fs&&!document.fullscreenElement){const r=fs.call(d);if(r&&r.catch)r.catch(()=>{})}
   }
   function show(list,search){
     grid.innerHTML="";grid.dataset.search=search?"1":"";
